@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/mahajanhemangi8767-cyber/integrationtest/issues"
   },
-  "homepage": "https://github.com/mahajanhemangi8767-cyber/integrationtest#readme"
+  "homepage": "https://github.com/mahajanhemangi8767-cyber/integrationtest#readme",
+  "dependencies": {
+    "pg": "^8.20.0"
+  }
 }
